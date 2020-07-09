@@ -10,13 +10,13 @@
   | 特定ユーザーの情報更新 | /users/:id | PUT or PATCH |
   | 特定ユーザーの情報削除 | /users/:id | DELETE |
 
-## /login
+## /auth
 
   | 目的 | エンドポイント | メソッド |
   | --- | --- | --- |
-  | ログイン画面 | /login | GET |
-  | ベーシック認証 | /login | POST |
-  | OAuth | /login/oauth | POST |
+  | ログイン画面 | /auth | GET |
+  | ベーシック認証 | /auth | POST |
+  | OAuth | /auth/oauth | POST |
 
 ## /equipments
 
