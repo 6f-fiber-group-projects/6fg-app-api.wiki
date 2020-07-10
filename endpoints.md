@@ -33,3 +33,4 @@
   | 特定実験装置の予約の削除 | /equipments/:id/reservation | DELETE |
   | 特定実験装置の使用状況の取得 | /equipments/:id/status | GET |
   | 特定実験装置の使用状況の変更 | /equipments/:id/status | PUT or PATCH |
+  | 特定実験装置ページへ遷移するQRコードの取得 | /equipments/:id/qrcode | GET |
