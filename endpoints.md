@@ -20,7 +20,6 @@
 
   | 目的 | エンドポイント | メソッド |
   | --- | --- | --- |
-  | ログイン画面 | /auth | GET |
   | ベーシック認証 | /auth | POST |
   | OAuth | /auth/oauth | POST |
 
