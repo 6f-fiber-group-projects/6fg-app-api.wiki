@@ -10,7 +10,7 @@
   | 特定ユーザーの情報更新 | /users/:id | PUT or PATCH |
   | 特定ユーザーの情報削除 | /users/:id | DELETE |
 
-## /auth
+## /authority
 
   | 目的 | エンドポイント | メソッド |
   | --- | --- | --- |
@@ -23,7 +23,7 @@
   | ベーシック認証 | /auth | POST |
   | OAuth | /auth/oauth | POST |
 
-## /equipments
+## /equipment
 
   | 目的 | エンドポイント | メソッド |
   | --- | --- | --- |
@@ -39,3 +39,12 @@
   | 特定実験装置の使用状況の取得 | /equipments/:id/status | GET |
   | 特定実験装置の使用状況の変更 | /equipments/:id/status | PUT or PATCH |
   | 特定実験装置ページへ遷移するQRコードの取得 | /equipments/:id/qrcode | GET |
+
+## /reservation
+
+  | 目的 | エンドポイント | メソッド |
+  | --- | --- | --- |
+  | 実験装置の予約 | /reservation/equipment | POST |
+  | 実験装置予約情報の取得 | /reservation/equipment/reservationId | GET |
+  | 実験装置予約情報の変更 | /reservation/equipment/reservationId | PUT or PATCH |
+  | 実験装置予約情報の削除 | /reservation/equipment/reservationId | DELETE |
