@@ -40,6 +40,6 @@
   | 目的 | エンドポイント | メソッド |
   | --- | --- | --- |
   | 実験装置の予約 | /reservation/equipment | POST |
-  | 実験装置予約情報の取得 | /reservation/equipment/reservationId | GET |
-  | 実験装置予約情報の変更 | /reservation/equipment/reservationId | PUT or PATCH |
-  | 実験装置予約情報の削除 | /reservation/equipment/reservationId | DELETE |
+  | 実験装置予約情報の取得 | /reservation/equipment/:reservationId | GET |
+  | 実験装置予約情報の変更 | /reservation/equipment/:reservationId | PUT or PATCH |
+  | 実験装置予約情報の削除 | /reservation/equipment/:reservationId | DELETE |
