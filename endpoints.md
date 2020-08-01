@@ -2,13 +2,13 @@
 
 ## /user
 
-  | 目的 | エンドポイント | メソッド |
-  | --- | --- | --- |
-  | ユーザー一覧 | /users | GET |
-  | ユーザーの新規登録 | /users | POST |
-  | 特定ユーザーの情報取得 | /users/:id | GET |
-  | 特定ユーザーの情報更新 | /users/:id | PUT or PATCH |
-  | 特定ユーザーの情報削除 | /users/:id | DELETE |
+  | 目的 | エンドポイント | メソッド | 権限 |
+  | --- | --- | --- | --- |
+  | ユーザー一覧 | /users | GET | viewer/admin |
+  | ユーザーの新規登録 | /users | POST | viwer/admin |
+  | 特定ユーザーの情報取得 | /users/:id | GET | viewer(自分のユーザーIDのみ)/admin |
+  | 特定ユーザーの情報更新 | /users/:id | PUT or PATCH | viewer(自分のユーザーIDのみ)/admin |
+  | 特定ユーザーの情報削除 | /users/:id | DELETE | viewer(自分のユーザーIDのみ)/admin |
 
 ## /authority
 
