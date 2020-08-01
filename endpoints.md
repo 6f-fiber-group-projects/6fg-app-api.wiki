@@ -12,28 +12,28 @@
 
 ## /authority
 
-  | 目的 | エンドポイント | メソッド |
-  | --- | --- | --- |
-  | 権限一覧 | /authority | GET |
+  | 目的 | エンドポイント | メソッド | 権限 |
+  | --- | --- | --- | --- |
+  | 権限一覧 | /authority | GET | viwer/admin |
 
 ## /auth
 
-  | 目的 | エンドポイント | メソッド |
-  | --- | --- | --- |
-  | ベーシック認証 | /auth | POST |
-  | OAuth | /auth/oauth | POST |
+  | 目的 | エンドポイント | メソッド | 権限 |
+  | --- | --- | --- | --- |
+  | 認証 | /auth | POST | viwer/admin |
+  | OAuth | /auth/oauth | POST | viwer/admin |
 
 ## /equipment
 
-  | 目的 | エンドポイント | メソッド |
-  | --- | --- | --- |
-  | 実験装置ー一覧 | /equipments | GET |
-  | 実験装置の新規登録 | /equipments | POST |
-  | 特定実験装置の情報取得 | /equipments/:id | GET |
-  | 特定実験装置の情報更新 | /equipments/:id | PUT or PATCH |
-  | 特定実験装置の情報削除 | /equipments/:id | DELETE |
-  | 特定実験装置の使用状況の変更 | /equipments/:id/status | PUT or PATCH |
-  | 特定実験装置ページへ遷移するQRコードの取得 | /equipments/:id/qrcode | GET |
+  | 目的 | エンドポイント | メソッド | 権限 |
+  | --- | --- | --- | --- |
+  | 実験装置ー一覧 | /equipments | GET | viwer/admin |
+  | 実験装置の新規登録 | /equipments | POST | admin |
+  | 特定実験装置の情報取得 | /equipments/:id | GET | viwer/admin |
+  | 特定実験装置の情報更新 | /equipments/:id | PUT or PATCH | admin |
+  | 特定実験装置の情報削除 | /equipments/:id | DELETE | admin |
+  | 特定実験装置の使用状況の変更 | /equipments/:id/status | PUT or PATCH |  viewer(自分のユーザーIDのみ)/admin |
+  | 特定実験装置ページへ遷移するQRコードの取得 | /equipments/:id/qrcode | GET | viwer/admin |
 
 ## /reservation
 
