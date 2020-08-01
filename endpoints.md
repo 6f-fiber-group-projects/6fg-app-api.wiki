@@ -32,14 +32,14 @@
   | 特定実験装置の情報取得 | /equipments/:id | GET | viwer/admin |
   | 特定実験装置の情報更新 | /equipments/:id | PUT or PATCH | admin |
   | 特定実験装置の情報削除 | /equipments/:id | DELETE | admin |
-  | 特定実験装置の使用状況の変更 | /equipments/:id/status | PUT or PATCH |  viewer(自分のユーザーIDのみ)/admin |
+  | 特定実験装置の使用状況の変更 | /equipments/:id/status | PUT or PATCH | viewer(自分のユーザーIDのみ)/admin |
   | 特定実験装置ページへ遷移するQRコードの取得 | /equipments/:id/qrcode | GET | viwer/admin |
 
 ## /reservation
 
-  | 目的 | エンドポイント | メソッド |
-  | --- | --- | --- |
-  | 実験装置の予約 | /reservation/equipment | POST |
-  | 実験装置予約情報の取得 | /reservation/equipment/:reservationId | GET |
-  | 実験装置予約情報の変更 | /reservation/equipment/:reservationId | PUT or PATCH |
-  | 実験装置予約情報の削除 | /reservation/equipment/:reservationId | DELETE |
+  | 目的 | エンドポイント | メソッド | 権限 |
+  | --- | --- | --- | --- |
+  | 実験装置の予約 | /reservation/equipment | POST | viwer/admin |
+  | 実験装置予約情報の取得 | /reservation/equipment/:reservationId | GET | viwer/admin |
+  | 実験装置予約情報の変更 | /reservation/equipment/:reservationId | PUT or PATCH | viewer(自分のユーザーIDのみ)/admin |
+  | 実験装置予約情報の削除 | /reservation/equipment/:reservationId | DELETE | viewer(自分のユーザーIDのみ)/admin |
