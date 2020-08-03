@@ -4,7 +4,7 @@
 
   | 目的 | エンドポイント | メソッド | 権限 |
   | --- | --- | --- | --- |
-  | ユーザー一覧 | /users | GET | viewer/admin |
+  | ユーザー一覧 | /users | GET | admin |
   | ユーザーの新規登録 | /users | POST | viwer/admin |
   | 特定ユーザーの情報取得 | /users/:id | GET | viewer(自分のユーザーIDのみ)/admin |
   | 特定ユーザーの情報更新 | /users/:id | PUT or PATCH | viewer(自分のユーザーIDのみ)/admin |
